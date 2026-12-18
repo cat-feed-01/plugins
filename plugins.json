@@ -94,7 +94,7 @@
   {
    "id": "torrenthub",
    "name": "Torrent 18+",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "scriptUrl": "https://raw.githubusercontent.com/cat-feed-01/plugins/main/plugins/mod14.js",
    "iconUrl": "https://raw.githubusercontent.com/cat-feed-01/plugins/main/icons/mod14.png",
    "adult": true,
