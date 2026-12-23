@@ -122,7 +122,7 @@
   {
    "id": "javsnap",
    "name": "JavSnap",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "scriptUrl": "https://raw.githubusercontent.com/cat-feed-01/plugins/main/plugins/mod17.js",
    "iconUrl": "https://javsnap.com/assets/client/icon/favicon.ico",
    "adult": true,
@@ -146,6 +146,24 @@
    "iconUrl": "https://www.javmost.ws/favicon.ico",
    "adult": true,
    "baseUrl": "https://www.javmost.ws"
+  },
+  {
+   "id": "littlepervert",
+   "name": "LittlePervert",
+   "version": "1.0.0",
+   "scriptUrl": "https://raw.githubusercontent.com/cat-feed-01/plugins/main/plugins/mod20.js",
+   "iconUrl": "https://littlepervert.com/favicon.ico",
+   "adult": true,
+   "baseUrl": "https://littlepervert.com"
+  },
+  {
+   "id": "seju",
+   "name": "Seju AI Shorts",
+   "version": "1.0.0",
+   "scriptUrl": "https://raw.githubusercontent.com/cat-feed-01/plugins/main/plugins/mod21.js",
+   "iconUrl": "https://seju.net/assets/images/favicon.png",
+   "adult": true,
+   "baseUrl": "https://seju.net"
   }
  ]
 }
