@@ -164,6 +164,15 @@
    "iconUrl": "https://seju.net/assets/images/favicon.png",
    "adult": true,
    "baseUrl": "https://seju.net"
+  },
+  {
+   "adult": true,
+   "baseUrl": "https://51dj3.net",
+   "iconUrl": "https://51dj3.net/favicon.png",
+   "id": "51dj",
+   "name": "51DJ AI Shorts",
+   "scriptUrl": "https://raw.githubusercontent.com/cat-feed-01/plugins/main/plugins/mod22.js",
+   "version": "1.0.0"
   }
  ]
 }
